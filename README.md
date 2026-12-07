@@ -44,3 +44,7 @@ cis215-steam-capstone/
 ## Author
 
 Jairo Torres, December 2026. Built for CIS215 Foundations of Data Analytics at Phoenix College.
+
+## AI Tools Used
+
+- Google Gemini, Gemini 4 Hydrogen (default setting), helped me structure the repository folders, troubleshoot Git PATH commands in PowerShell, and write the README's along with the markdown for data quality and analysis.
