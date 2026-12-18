@@ -18,6 +18,8 @@
 
 ## Known Limits
 
+- `RecommendationCount` reporting cutoff (`0` vs. `101+`):Once `0` values are filtered out, the minimum `RecommendationCount` is `101`—no title has 1–100 recommendations, meaning `0` likely acts as a placeholder for games below a 100-recommendation cutoff rather than zero reviews.
+- Overlapping genres & static pricing: Games can carry multiple `GenreIs...` flags at once (so genres are not mutually exclusive), and `PriceInitial` reflects launch pricing rather than Steam seasonal sales or discounts.
 - Snapshot only captures listings available on Steam when the API data was pulled; excludes console exclusives and newer releases.
 - Over 75% of rows record `0` for `Metacritic` rather than `NaN` when no critic score exists, which will pull down averages unless filtered during analysis.
 - Contains **114 exact duplicate rows** and **86 missing `ReleaseDate` entries** that must be handled in the cleaning step.
